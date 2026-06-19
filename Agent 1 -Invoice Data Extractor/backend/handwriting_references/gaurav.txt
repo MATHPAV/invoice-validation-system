@@ -1,0 +1,6 @@
+NOTE: This handwriting is written vertically in columns (top to bottom), not rows.
+Column 1 (uppercase): A B C D E F G H I J K L M N O P Q R S T
+Column 2 (uppercase continued + lowercase start): U V W X Y Z
+Column 3 (lowercase): a b c d e f g h i j k l m n o p q r
+Column 4 (lowercase continued): s t u v w x y z
+Column 5 (numbers): 1 2 3 4 5 6 7 8 9 0
